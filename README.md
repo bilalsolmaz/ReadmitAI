@@ -541,7 +541,6 @@ Bu proje kapsamında aşağıdaki kavramlar uygulamalı olarak öğrenilmiştir:
 
 <div align="center">
 
-### 🌟 Projeyi beğendiyseniz ⭐ vermeyi unutmayın!
 
 **ReadmitAI** — Yapay Zeka ile Sağlıkta Erken Uyarı Sistemi
 
