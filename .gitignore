@@ -1,0 +1,41 @@
+# ============================================================
+# ReadmitAI — .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Sanal Ortam ---
+venv/
+env/
+.venv/
+
+# --- Büyük Veri Dosyaları (GitHub 100MB limiti!) ---
+data/raw/
+data/processed/
+
+# --- Node.js ---
+node_modules/
+fronted/node_modules/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Diğer ---
+*.log
+patch_scripts.py
+test.py
